@@ -2,8 +2,6 @@
 
 ***
 
-###Use styles by typing a slash followed by the style marker, and end your style with a pipe "|"
-
 Fonts are like: 
 [$FontName|](http://fonts.google.com/)
 
@@ -22,6 +20,8 @@ Colors: use [hex](http://www.color-hex.com/) colors or [web-friendly colors](htt
 ***
 
 ##Styles:
+
+###Use styles by typing a slash followed by the style marker, and end your style with a pipe "|"
 
 /* = /*bold|
 
