@@ -49,3 +49,10 @@ You can use multiple styles in a message, eg;
 >/^/^/^SUPER BIG TEXT!|||
 
 >/_/%Underlined and emphasized.||
+
+
+Make a link with custom text like this:
+
+https://github.com/YOURsammich/awakens/[{Awakens!}]
+
+that will make your message look like this: [Awakens!](https://github.com/YOURsammich/awakens/)
