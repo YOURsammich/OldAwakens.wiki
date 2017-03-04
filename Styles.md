@@ -58,7 +58,7 @@ You can use multiple styles in a message, eg;
 
 ***
 
-Make a link with custom text like this:
+##Make a link with custom text like this:
 
 https://github.com/YOURsammich/awakens/[{Awakens!}]
 
