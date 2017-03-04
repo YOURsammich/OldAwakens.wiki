@@ -37,7 +37,7 @@ Colors: use [hex](http://www.color-hex.com/) colors or [web-friendly colors](htt
 
 /+ = /+spin|
 
-/` = /`normalize
+/\` = /\`normalize
 
 /& = /&marquee|
 
