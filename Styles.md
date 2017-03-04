@@ -1,11 +1,15 @@
 #Here's the rundown on styles you can use:
 
+***
+
 ###Use styles by typing a slash followed by the style marker, and end your style with a pipe "|"
 
 Fonts are like: 
 [$FontName|](http://fonts.google.com/)
 
 **Note: Fonts are case-sensitive**
+
+***
 
 Colors: use [hex](http://www.color-hex.com/) colors or [web-friendly colors](https://en.wikipedia.org/wiki/Web_colors)
 
@@ -14,6 +18,8 @@ Colors: use [hex](http://www.color-hex.com/) colors or [web-friendly colors](htt
 \##F0F - background color
 
 \###F0F - glow color
+
+***
 
 ##Styles:
 
@@ -50,6 +56,7 @@ You can use multiple styles in a message, eg;
 
 >/_/%Underlined and emphasized.||
 
+***
 
 Make a link with custom text like this:
 
