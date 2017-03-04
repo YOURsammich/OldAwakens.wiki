@@ -2,6 +2,7 @@
 
 ***
 
+* /clear will clear all the messages on the screen.
 * Click the button in the bottom-right corner to see the list of available users. When a user is typing you can see it with a blue indicator by their name.
 * Press shift+up or shift+down to cycle through the messages you've sent.
 * Type the first couple letters of a user's name and press TAB to have it auto-completed.
